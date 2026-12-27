@@ -1,0 +1,82 @@
+# Where lessons disagree or qualify each other
+
+- **Selling to startups.** 18 [10:34] [12:04] calls startups the easiest customers and recommends them to most companies. 20 [7:36] says it wastes time if only big companies have the problem.
+- **Easy customers.** 18 [10:34] says first customers should be the easiest to close. 20 [6:04] [9:06] warns that easy to talk to is different from likely to buy.
+- **Free pilots.** 18 [13:35] [15:05] says no free trials in B2B; use a money-back guarantee or opt-out. 19 [14:44] allows a free pilot for the first one or two customers, then moves to the opt-out contract [13:44].
+- **When to raise price.** 18 [13:35] and 19 [9:22] push for willingness to pay early. 20 [15:08] says it is fine to hold your price back until you know their cost and budget, especially with heavy customization.
+- **Cold outreach as the main channel.** 18 [15:05] [16:35] and 21 [3:01] treat it as a volume game. 20 [6:04] ranks cold email as usually least efficient, after inbound and warm introductions. 22 [1:01] [11:33] gets the first customers from your network and says cold email fails if the buyer isn't in their inbox.
+- **Volume or targeting.** 18 [13:35] says send more to find early adopters. 21 [4:32] [6:03] prefers 100 targeted emails to 1,000 untargeted, while still wanting dozens a day.
+- **Funnel numbers.** 18 [15:05] gets 2 customers from 500 emails; 21 [1:31] [3:01] gets 1 from 800. Both are illustrations, not benchmarks.
+- **Email length.** 18 [6:03] says 6 to 8 sentences at most. 22 [10:24] says under 75 words.
+- **How much the copy matters.** 22 [8:54] says exact wording matters less than people think. 21 [9:03] says replies come down to what you write, though it ranks targeting first.
+- **LinkedIn or email.** 21 [6:03] says email usually wins and [7:33] that it varies by industry. 22 [7:23] cites a founder for whom LinkedIn was the best cold channel.
+- **NPS.** 25 [17:35] says plus 50 is the minimum for a new consumer company and that it tracks word of mouth. 26 [14:36] says NPS is a bad measure of product market fit and top products score badly.
+- **Payment as proof of retention.** 24 [9:06] measures who still pays. 27 [16:40] says people stop using before they stop paying, so track paying and active together. 26 [11:45] says to track usage on annual contracts.
+- **Opt-out contracts as recurring revenue.** 28 [13:34] says you can count them almost immediately. 19 [14:44] says to tell investors which customers are still in the opt-out period.
+- **How much of the value to charge.** 28 [3:02] says 25 to 50 percent, about a third. The example in 19 [6:20] works out to 20 percent.
+- **How precise pricing can be.** 28 [3:02] says the value equation gets you most of the way. 20 [15:08] says there is no formula and early pricing is mostly guessing.
+- **When to stop raising prices.** 28 [15:06] says when you lose over 25 percent of deals on price. 23 [21:15] and 18 [15:05] say when customers complain but still pay.
+- **Discounted first users.** 18 [13:35] says a non-payer isn't a customer. 23 [25:46] allows a lower price for a first user, a logo or lock-in. 19 [14:44] allows free pilots for the first customer or two.
+- **Pilot length.** 28 [13:34] says two weeks, maybe four. 19 [10:53] says perhaps 7 or 14 days if the product is dialed in.
+- **Usage-based pricing.** 23 [1:33] lists it among nine proven models. 28 [7:34] prefers committed recurring revenue.
+- **Referral programs.** 25 [4:53] counts paid referral schemes as paid acquisition. 26 [22:04] [25:02] treats them as a way to amplify word of mouth.
+- **Paid ads.** 26 [23:32] calls them powerful once you have revenue, with payback in one to three months [30:11]. 25 [8:48] warns consumer companies against more than half of growth being paid.
+- **Main metric.** 24 [6:05] says revenue for most B2B companies. 24 [7:35] and 25 [0:09] say active users can come first for early consumer companies.
+- **Work at a startup first, or start now.** 01 [12:15] calls working at one the best preparation. 05 [33:26] says that advice was wrong, because you learn faster by starting.
+- **Starting young.** 05 [18:14] [19:46] says not in college. 01 [7:42] says spending a year on a startup right after graduating is low risk.
+- **What a failed startup is worth.** 04 [8:01] says it isn't much of a badge. 01 [9:14] says many employers seek out startup experience.
+- **Finding ideas.** 05 [24:22] says not to consciously try to think of startup ideas. 01 [10:44] [12:15] recommends regular idea conversations with smart people.
+- **Automating sales.** 03 [1:14] [2:18] says automate everything, sales included. 18 [3:02], 20 [1:32] and 22 [11:33] say founders do early sales by hand first. All of them delay hiring salespeople.
+- **Several products or one wedge.** 03 [1:14] speaks well of building several products in parallel. 19 [2:39] [4:10] says build one narrow wedge and sell it to 10 similar customers first.
+- **Showing people your idea.** 01 [13:49] suggests pitching a side project to possible users. 17 [6:05] [9:06] says hold the idea back, and that "would you use it" answers mean nothing.
+- **Growth as proof.** 05 [9:07] defines doing well, for investors, as growing fast. 26 [15:52] and 27 [10:35] say growth without flat retention is wasted effort.
+- **AI costs.** 04 [11:20] expects token prices to keep falling. 24 [16:40] and 28 [4:32] say to count AI costs in full now.
+- **Exciting or boring ideas.** 07 [10:10] [11:22] says pivot toward what excites you and drop dull ideas. 09 [10:35] [16:39] says boring spaces have higher hit rates and passion follows success. 11 [15:08] [10:36] says work on what captures the imagination, but don't flee your own "boring" expertise.
+- **Easy or hard to start.** 07 [11:22] [18:01] wants something you can build and validate fast, especially in a pivot. 09 [15:09] and 11 [3:00] say ideas that are hard to start are often better. 06 [8:15] says take the most ambitious version.
+- **Getting experience elsewhere first.** 05 [33:26] says you learn faster by just starting. 01 [12:15], 09 [19:40] and 11 [12:07] recommend startup jobs or internships at the frontier.
+- **Be the provider or sell software to it.** 06 [6:46] says be the insurer or the bank. 24 [18:11] says look for a software-only version. 23 [9:06] and 09 [12:06] warn about businesses that depend on people delivering a service.
+- **How long before giving up.** 07 [2:27] [13:50] says many months without results is a strong signal to pivot. 11 [40:45] says about a year to find the right idea is normal. 01 [6:11] says expect at least a year before you can tell. These fit together if the year covers several ideas, not one failing one.
+- **Founder-market fit.** 09 [6:02] calls it probably the most important test of an idea, and 07 [16:53] scores ideas on it. 06 [1:05] warns against using it to rule yourself out. 09 [28:40] and 11 [18:09] show founders building expertise on purpose.
+- **Searching for ideas on purpose.** 05 [24:22] says don't. 09 [19:40] [21:10] agrees that noticing them is better, then gives recipes for people who need one now. 11 [18:09] encourages active searching.
+- **Starting from AI.** 09 [1:31] warns against picking a technology and hunting for a use. 11 [21:09] [24:10] starts from excitement about AI but sends founders into real jobs and industries to find the problem.
+- **A little traction.** 07 [6:09] calls it a trap that keeps founders on a weak idea. 26 [13:06] and 27 [10:35] say a small group that keeps coming back is a good sign. Judge by retention, not user count.
+- **How heavy a pivot should feel.** 07 [1:14] says light and frequent early on. 06 [3:24] says commit fully each time. Both want one idea at a time.
+- **Finding a co-founder.** 09 [30:10] suggests joining someone who already has an idea. 08 [12:04] [13:34] says a near stranger isn't ideal, so look for similarity and do a trial period.
+- **Social products.** 09 [12:06] puts social networks among the lowest hit rates of the past decade. 11 [15:08] praises an AI social network, while saying its outcome was still unknown.
+- **Solo or with a co-founder.** 08 [3:01] says put your effort into finding a co-founder first in about 90 percent of cases, with a narrow exception for engineers with deep expertise. 15 [15:53], a guest founder, would start now by asking why it can't be just him.
+- **How many ideas to explore.** 15 [21:32] would start from a wider set of ideas, though not with parallel customer conversations. 06 [2:06] says one idea at a time.
+- **Small or ambitious.** 15 [18:31] says keep the surface area very small. 06 [8:15] says take the most ambitious version, and 13 [8:57] rejects a plan too small to care about. They fit together as a big ambition with a narrow first product.
+- **Build for today's models or tomorrow's.** 16 [37:13] says build for the model six months out, even if the product barely works yet. 07 [11:22] says pick something quick to ship and validate. 06 [5:42] sits between them.
+- **Has AI changed how startups work.** 12 [0:09] says fundamentally, and 15 [21:32] says choosing is now the bottleneck. 04 [15:32] says almost everything is the same and shipping speed still predicts success best.
+- **How big AI productivity gains are.** 12 [3:47] [5:00] claims close to 10x, and repeats a 1,000x figure without measurements. 16 [39:48] [40:53] reports 70 and 150 percent per engineer, measured mainly by pull requests at a company that makes the models. Set expectations from the measured figures.
+- **AI spending.** 12 [7:32] says accept an uncomfortably high bill, and 15 [36:40] adds not to bankrupt the company. 24 [16:40] and 28 [4:32] say count AI costs in your margins. Internal use and the cost of serving customers are separate questions.
+- **How much to hand a coding agent.** 14 [5:12] says build and check section by section, and warns the advice may date. 16 [26:41] says get the plan right, then let it run.
+- **Reviewing AI code.** 12 [5:00] praises a team aiming for no human writing or review. 13 [17:05] [18:10] adds separate review and testing steps, and 14 [5:12] checks each section.
+- **Instruction files for coding agents.** 14 [10:51] says founders with hundreds of lines get far better results. 16 [9:51] says keep the file minimal and start over if it grows long.
+- **What agents may access.** 12 [2:44] puts agents throughout company communications. 15 [5:10] [6:40] starts read-only and controls network traffic before allowing writes. 13 [19:42] warns about supply chain attacks.
+- **One company brain or several agents.** 12 [1:39] [2:44] wants the whole company readable by one intelligence. 15 [43:45] prefers several agents with limited scope.
+- **Asking users to change behavior.** 16 [27:51] says people won't do a new thing. 17 [9:06] treats it as hard but part of the ask. 10 [4:17] sees openings when a technology spreads and habits shift.
+- **Using AI to judge an idea.** 13 [7:27] uses an AI session to question an idea. 15 [20:02] [21:32] says the deciding signal comes from real customers. Treat the session as preparation, not validation.
+- **Raising or bootstrapping.** 29 [19:42] says bootstrapping forever is a bad path. 07 [12:25] says many good businesses don't need venture capital, and 30 [7:36] says not to apply to YC if you don't want that route.
+- **What investor rejection means.** 29 [12:09] says if investors aren't investing, the startup isn't good enough yet. 29 [22:44] and 11 [36:14] say strong companies get rejected too. Paying users are better evidence than investor interest.
+- **How easy money is to raise.** 29 [25:46] said in 2022 that investors had more money than ever. 24 [19:41] says higher rates make them resist negative margins, and 05 [36:28] says to assume the next raise will be hard.
+- **Build first or raise first.** 29 [6:05] says build first, though its biotech example raised on an idea 29 [16:41]. For expensive ideas, 04 [11:20] says scale the first step to the money you have.
+- **Domain expertise.** 31 [27:38] [28:54] says it wasn't needed, except perhaps in fields like quantum or fusion. 05 [28:54] and 11 [10:36] put expertise first.
+- **How far ahead to build for AI models.** 31 [31:14] says today and maybe one step ahead. 16 [37:13] says six months out.
+- **Pausing sales to fix the product.** 31 [13:32] froze sales for six months, with about 35 million dollars banked and customers who punish failure. 18 [1:31] warns against hiding in code when customers need recruiting. The freeze is a guest's story, not a rule.
+- **Hiring with AI.** 31 [17:44] grew past 750 people and 32 [33:05] expects AI to lead to more hiring. 03 [2:18] and 12 [7:32] say delay headcount, and 05 [33:26] says hire late.
+- **Learning to code.** 32 [41:35] says writing code by hand will be automated, so learn systems thinking. 01 [13:49], 30 [15:09] and 31 [51:56] say technical ability on the team still matters a lot.
+- **The future of engineers.** 32 [32:03] says software engineering jobs are growing. 16 [44:40] expects the job title to fade.
+- **Student founders.** 30 [1:33] says it's never too early to apply to YC, and 31 [5:09] left before finishing a master's thesis. 05 [18:14] says don't start a startup in college.
+- **Reporting revenue.** 30 [15:09] says misrepresenting revenue disqualifies an application. 28 [13:34] and 19 [14:44] allow counting opt-out contracts as recurring, and 19 [14:44] says to tell investors which customers can still opt out. Always disclose it.
+- **Location.** 31 [24:13] calls its Stockholm base a strength, but moved into the US to grow 31 [16:11]. 02 [18:07] says startups that return home become unicorns about half as often.
+- **How DoorDash started.** 09 [25:40] says Stanford students wanted restaurant delivery. 35 [1:02] [2:32], its CEO, says it came from shadowing a macaroon shop that was turning down delivery orders. Prefer the CEO's account.
+- **Strong numbers and investor interest.** 29 [12:09] and 05 [9:07] say do well and investors will follow. 35 [21:14] [22:44] and 33 [4:35] [5:49] describe strong numbers alongside years of rejection.
+- **Contrarian or crowded.** 34 [13:53] says doing the same startup as everyone rarely gives the biggest outcomes. 09 [16:39] and 11 [37:45] say competition can be a good sign and shouldn't scare you off.
+- **Holding a lonely belief.** 33 [6:49] says back beliefs nobody else agrees with. 34 [15:03] [16:06] says if you can't find anyone who shares yours, pay attention to that.
+- **Persist or pivot.** 33 [30:26] and 34 [12:49] favor holding on for years, and 34 [12:49] ties conviction to growing evidence. 07 [6:09] [7:39] says most founders wait too long and shouldn't plan around survivor stories.
+- **Experience or learning by doing.** 34 [11:16] bets on fluency with AI tools over years of experience, and 35 [28:11] says doing the work makes you an expert quickly. 09 [6:02] ranks founder-market fit first, and 11 [10:36] says start from your own expertise.
+- **Taking on incumbents.** 33 [10:35] says a startup using agents well can outcompete them. 04 [4:14] says don't attack a giant head on until its model is obsolete.
+- **Spending ahead of demand.** 35 [19:42] [21:14] says DoorDash had to invest in scale before the math worked. 24 [21:13] and 25 [12:25] say fix negative unit economics before scaling. DoorDash is one company's story.
+- **Is today's AI enough.** 33 [9:05] says today's models already hold decades of opportunity. 16 [37:13] says build for the model six months out.
+- **Moving to the Bay Area.** 34 [16:06] and 02 [18:07] favor it, though the speaker in 34 [16:06] says he has less feel now for whether it still holds.

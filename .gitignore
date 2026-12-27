@@ -1,0 +1,6 @@
+# YC transcripts stay on this computer
+private-transcripts/
+# Research, test results and unsent letters stay on this computer
+research/
+.DS_Store
+__pycache__/

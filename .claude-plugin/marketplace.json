@@ -1,0 +1,12 @@
+{
+  "name": "startup-mentor",
+  "description": "A startup mentor for Claude Code, grounded in YC Startup School lessons. Independent project, not affiliated with Y Combinator.",
+  "owner": { "name": "Caden Sechler" },
+  "plugins": [
+    {
+      "name": "startup-mentor",
+      "source": "./plugins/startup-mentor",
+      "description": "Turn a Claude Code conversation into an ongoing startup mentoring session, with sources for its advice and optional private memory."
+    }
+  ]
+}
