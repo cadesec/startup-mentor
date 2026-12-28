@@ -1,6 +1,6 @@
 {
   "name": "startup-mentor",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Turn a Claude Code conversation into an ongoing startup mentoring session, grounded in YC Startup School lessons. Independent project, not affiliated with Y Combinator.",
   "author": { "name": "Caden Sechler" }
 }

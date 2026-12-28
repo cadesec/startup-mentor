@@ -1,6 +1,6 @@
 # Startup Mentor
 
-A startup mentor that runs inside Claude Code. It advises you using lessons from YC's Startup School, links to the part of the talk its advice comes from, and can remember your startup between sessions.
+A startup mentor that runs inside Claude Code. It advises you using lessons from YC's Startup School, tells you which talks its advice comes from when you ask, and can remember your startup between sessions.
 
 It's free and uses the Claude Code access you already have. There's no separate app, account or API key.
 
@@ -68,16 +68,18 @@ These are shortened from test conversations. The founders are made up.
 
 The knowledge base is a set of notes on 35 Startup School videos, one file per lesson. Each note covers the reasoning, examples, numbers and exceptions, with timestamps. Each note also lists where other speakers disagree, so the mentor can tell you when advice is split.
 
-For each question, the mentor checks a short index, then usually opens one to three lessons. It never loads the whole library at once.
+Installing the plugin puts those notes on your computer as text files. When you ask something, Claude checks a short index, then usually opens one to three lessons, which is why you'll see it reading files. It never loads the whole library at once. The thinking is done by Claude, on your own account. Nothing else runs on your computer, and nothing depends on mine.
 
 Its wording tells you where advice comes from:
 
 | Source | How it sounds |
 |---|---|
-| A lesson says it | Names the speaker and links the moment |
-| Drawn from several lessons | Says it's combining them and links each one |
+| A lesson says it | Gives it as plain advice. Names the speaker and links the talk now and then, for a quote or idea worth hearing from them |
+| Drawn from several lessons | Says it's putting ideas together, or that the advice is split |
 | Its own judgment about your case | "My read" |
 | Not in the lessons | Says so, and suggests who to ask |
+
+To see the sources, ask "where does that come from?" It names the speakers and links their talks.
 
 ## Your notes and privacy
 
@@ -107,14 +109,14 @@ Your saved notes stay in `~/.startup-mentor/`. Delete that folder if you don't w
 
 ## Known limitations
 
-- It can misstate a lesson, usually by leaving out a condition the speaker attached. In testing, a strict grader found at least one fault in 21 of 56 answers. None were rated harmful, but open the linked talk before you act on something that matters.
-- Links open at the nearest caption block, so the words can come up to a minute and a half later. Now and then a link goes to the wrong part of the talk.
+- It can misstate a lesson, usually by leaving out a condition the speaker attached. In testing of the first version, a strict grader found at least one fault in 21 of 56 answers. None were rated harmful, but ask for the source and check the talk before you act on something that matters.
+- Links open the whole talk, not the exact moment. The notes in [`knowledge/lessons`](knowledge/lessons) have approximate timestamps if you want to check a claim.
 - It isn't a lawyer, accountant or financial advisor.
 - It only knows these 35 videos, not all of YC's advice. The six Paul Graham essays in the curriculum aren't included, because I don't have permission to use them. Some are years old, and notes don't capture everything in a talk.
 - The notes were written by AI from automatic captions, which contain mistakes. Doubtful numbers and names are marked in the notes.
 - It keeps notes for one startup at a time.
 - Claude Opus is recommended. In a small side-by-side test it passed as many questions as Sonnet and made fewer mistakes that could mislead you. Other models are untested.
-- It has been tested on macOS, but not yet on Windows or in the desktop app.
+- It has been tested on macOS, in the terminal and in the Claude desktop app's Code tab, but not yet on Windows. It doesn't run in regular Claude chat.
 
 ## Sources and credit
 

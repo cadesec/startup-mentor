@@ -1,6 +1,7 @@
 """Build the plugin's reference files from knowledge/. Run after changing any lesson note.
 
-Turns timestamps into links, writes the lesson index, and refuses to ship transcripts.
+Drops the timestamps, writes the lesson index, and refuses to ship transcripts.
+Timestamps stay in knowledge/ so a claim can be checked against its talk.
 Before a release, raise "version" in plugin.json. Installed copies only update when it changes.
 """
 import re, shutil, sys
@@ -10,14 +11,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC, OUT = ROOT / "knowledge", ROOT / "plugins/startup-mentor/skills/mentor/references"
 
 
-def seconds(t):
-    n = 0
-    for part in t.split(":"): n = n * 60 + int(part)
-    return n
-
-
-def link(text, vid):
-    return re.sub(r"\[(\d[\d:]*)\](?!\()", lambda m: f"[{m[1]}](https://youtu.be/{vid}?t={seconds(m[1])})", text)
+def untimed(text):
+    return re.sub(r"[ \t]*\[\d[\d:]*\]", "", text)
 
 
 def field(fm, key):
@@ -29,12 +24,10 @@ def field(fm, key):
 lessons = OUT / "lessons"
 shutil.rmtree(lessons, ignore_errors=True)
 lessons.mkdir(parents=True)
-index, topics, vids, who = [], {}, {}, {}
+index, topics, who = [], {}, {}
 for path in sorted((SRC / "lessons").glob("*.md")):
     _, fm, body = path.read_text(encoding="utf-8").split("---\n", 2)
     n, title, speaker = path.stem, field(fm, "title"), field(fm, "speaker")
-    vid = re.search(r"v=([\w-]+)", field(fm, "url"))
-    vids[n] = vid[1] if vid else None
     era, voice = field(fm, "era"), field(fm, "voice")
     tags = [t.strip() for t in field(fm, "topics").strip("[]").split(",")]
     for t in tags: topics.setdefault(t, []).append(n)
@@ -43,7 +36,7 @@ for path in sorted((SRC / "lessons").glob("*.md")):
     body = body.replace(limits, "").replace("## Teachings", limits.strip().replace("## Limits and exceptions", "## Limits and exceptions\nWritten by the note taker. Credit a line to the speaker only where it says he or she said it.") + "\n\n## Teachings", 1)
     who[n] = speaker.split(", interviewed")[0]
     header = f"# {title}\n\n{speaker} | {voice} | year: {era} | {field(fm, 'url')}\n"
-    (lessons / path.name).write_text(header + (link(body, vids[n]) if vids[n] else body), encoding="utf-8")
+    (lessons / path.name).write_text(header + untimed(body), encoding="utf-8")
     index.append(f"**{n} {title}** ({speaker}; {voice}{'' if era == 'not stated' else ', ' + era})\n" + " ".join(answers))
 
 (OUT / "index.md").write_text(
@@ -63,9 +56,8 @@ for line in re.findall(r"^- \*\*.+$", (SRC / "tensions.md").read_text(encoding="
         elif re.fullmatch(r"\[\d[\d:]*\]", piece):
             if piece not in (SRC / f"lessons/{current}.md").read_text(encoding="utf-8"):
                 sys.exit(f"STOP: tensions.md cites {current} {piece}, which isn't in that lesson's note")
-            piece = link(piece, vids[current])
         out.append(piece)
-    for n in named: differs.setdefault(n, []).append("".join(out))
+    for n in named: differs.setdefault(n, []).append(untimed("".join(out)))
 for n, lines in differs.items():
     with open(lessons / f"{n}.md", "a", encoding="utf-8") as f:
         f.write("\n\n## Where speakers differ\n" + "\n".join(lines) + "\n")
